@@ -8,7 +8,7 @@ Software Engineer from Istanbul (ITU Computer Engineering, 2026). I build and sh
 |---|---|---|
 | **[Klaris](https://klaris.com.tr)** | Cosmetic-ingredient analysis app for the Turkish market, live on the App Store and Google Play. Scan a barcode to get plain-Turkish ingredient explanations and a product score with open reasoning. 1.5 million+ products, 16,000+ automated tests. | Swift · SwiftUI · Kotlin · Jetpack Compose · FastAPI · PostgreSQL · Redis · Docker |
 | **[TR Academia](https://tracademia.info)** | Free, transparent directory and field-normalized ranking of more than 200,000 academics in Türkiye, with about 5 million deduplicated publications and an open, versioned scoring method. | Python · FastAPI · MongoDB · Meilisearch · OpenAlex |
-| **[TRBio](https://trbio.info)** | ITU graduation project, built with Naya Şahin and supervised by Assoc. Prof. Ali Çakmak: a curated knowledge base and co-authorship network of Türkiye's bioinformatics community, with a collaborator recommender. Two first-author manuscripts: one revised and resubmitted to *Briefings in Bioinformatics* (December 2026), the other submitted to *Database* (November 2026). | Python · FastAPI · MongoDB · D3.js · Ollama |
+| **[TRBio](https://trbio.info)** | ITU graduation project, built with Naya Şahin and supervised by Assoc. Prof. Ali Çakmak: a curated knowledge base and co-authorship network of Türkiye's bioinformatics community, with a collaborator recommender. Two first-author manuscripts: one revised and resubmitted to *Briefings in Bioinformatics* (December 2026), the other in major revision at *Database*. | Python · FastAPI · MongoDB · D3.js · Ollama |
 
 Klaris and TR Academia code is private; the TRBio research code is public (below).
 
